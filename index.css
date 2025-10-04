@@ -1,0 +1,947 @@
+/* =========================================================
+   BASE / RESET
+   ========================================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fdfbfb;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: rgba(48, 48, 49, 1);
+  line-height: 1.6;
+  overflow-x: hidden; /* guard rail */
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+.navbar {
+  position: relative;
+  z-index: 10000; /* keep links clickable above sections */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 50px;
+  background: #fdfbfb;
+}
+
+/* brand */
+.logo .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 32px;
+  width: auto;
+}
+
+.logo .brand span {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.1;
+  color: rgba(48, 48, 49, 1);
+  white-space: nowrap;
+}
+
+/* desktop menu */
+.menu ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.menu a {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+  color: rgba(48, 48, 49, 1);
+  text-decoration: none;
+}
+
+.menu a.request-link {
+  color: blue;
+}
+
+.menu a:hover,
+.menu a:focus {
+  text-decoration: underline;
+}
+
+/* hamburger */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 5px 0;
+  background: rgba(48, 48, 49, 1);
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 30px 10%;
+  background: #fdfbfb;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-family: "Nunito", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  background: #4caf82;
+  color: #fdfbfb;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+.cta-btn:hover {
+  background: #3c926b;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  overflow: visible;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+/* =========================================================
+   SECOND PAGE
+   ========================================================= */
+.second-page {
+  text-align: center;
+  background: #fdfbfb;
+  padding: 250px 10%;
+  margin: 0;
+}
+
+.second-page h1 {
+  font-family: "Nunito", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.second-page p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 280px;
+  max-width: 360px;
+  background: #fff;
+  padding: 100px 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card img {
+  width: 60px;
+  margin-bottom: 25px;
+}
+.feature-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+.feature-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  max-width: 280px;
+}
+
+/* =========================================================
+   THIRD PAGE
+   ========================================================= */
+.third-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 0 20%;
+  padding-bottom: 200px;
+  background: #fdfbfb;
+}
+
+.third-page-left {
+  flex: 1;
+  max-width: 520px;
+}
+.third-page-logo {
+  width: 60px;
+  margin-bottom: 30px;
+}
+
+.third-page-left h1 {
+  font-family: "Nunito", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.third-page-left p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* card with green shadow */
+.third-page-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.card-container {
+  position: relative;
+  display: inline-block;
+}
+.card-container::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 100%;
+  height: 100%;
+  background: #5a8f7b;
+  border-radius: 10px;
+  z-index: 0;
+}
+.third-page-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+/* =========================================================
+   FOURTH PAGE
+   ========================================================= */
+.fourth-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 0 10% 150px;
+  background: #fdfbfb;
+  margin: 0;
+}
+
+.fourth-page-left {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fourth-page-left::before {
+  content: "";
+  position: absolute;
+  top: 170px;
+  left: 140px;
+  width: 70%;
+  height: 70%;
+  background: url("../Assets/4thpagedots.svg") no-repeat;
+  background-size: contain;
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.fourth-page-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 14px;
+  z-index: 1;
+  display: block;
+}
+
+.fourth-page-right {
+  flex: 1;
+  max-width: 560px;
+}
+.fourth-page-logo {
+  width: 64px;
+  margin-bottom: 22px;
+  display: block;
+}
+
+.fourth-page-right h1 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.1;
+  color: #222;
+  margin: 0 0 20px;
+}
+
+.fourth-page-right p {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================================
+   FIFTH PAGE
+   ========================================================= */
+.fifth-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  padding: 80px 10%;
+  background: #fdfbfb;
+}
+
+.fifth-page-left {
+  flex: 1;
+  max-width: 620px;
+}
+.fifth-page-logo {
+  width: 64px;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.fifth-page-left h1 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.1;
+  color: #222;
+  margin: 0 0 18px;
+}
+
+.fifth-page-left p {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.75;
+  margin: 0;
+  max-width: 56ch;
+}
+
+.fifth-page-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fifth-page-card {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  display: block;
+}
+
+/* =========================================================
+   SIXTH PAGE
+   ========================================================= */
+.sixth-page {
+  padding: 80px 10% 110px;
+  background: #fdfbfb;
+  text-align: center;
+}
+
+.sixth-heading h1 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+
+.sixth-heading p {
+  max-width: 920px;
+  margin: 0 auto 40px;
+  color: #666;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* cards */
+.sixth-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0 auto 40px;
+  align-items: start;
+}
+
+.task-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 22px 24px 18px;
+  text-align: left;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.12), 0 14px 24px rgba(0, 0, 0, 0.06);
+  height: auto; /* size by content */
+}
+
+.task-card h3 {
+  font-weight: 800;
+  font-size: 20px;
+  color: #2b2b2b;
+  margin: 0 0 10px;
+}
+.task-card .card-body {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.badge {
+  background: #6ea892;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 999px;
+}
+
+.apply {
+  font-weight: 700;
+  color: #2b2b2b;
+}
+
+/* sixth-page button */
+.sixth-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 136px;
+  height: 64px;
+  padding: 20px 24px;
+  margin: 40px auto 0;
+  background: #303031;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-family: "Proxima Nova", "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  white-space: nowrap;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+.sixth-cta:hover {
+  background: #404041;
+  transform: translateY(-2px);
+}
+
+/* dotted divider */
+.sixth-page .divider {
+  width: 100vw;
+  height: 80px;
+  background: url("../Assets/Divider.svg") center repeat-x;
+  background-size: contain;
+  margin: 0;
+  padding-top: 200px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* =========================================================
+   SEVENTH PAGE
+   ========================================================= */
+.seventh-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 0 10% 60px;
+  background: #fdfbfb;
+  color: #303031;
+  margin-top: -200px;
+}
+
+.seventh-heading {
+  flex: 1;
+  max-width: 640px;
+}
+
+.seventh-heading h1 {
+  font-family: "Bely Display", "Nunito", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 64px;
+  color: #303031;
+  margin: 0 0 20px;
+  text-align: left;
+}
+
+.seventh-heading p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #595959;
+  margin: 0 0 28px;
+  max-width: 60ch;
+}
+
+/* seventh-page button */
+.seventh-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 219px;
+  height: 64px;
+  padding: 20px 32px;
+  border-radius: 8px;
+  border: none;
+  background: #71a894;
+  color: #fff;
+  font-family: "Proxima Nova", "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.seventh-cta:hover {
+  background: #5c987f;
+  transform: translateY(-2px);
+}
+
+/* right illustration */
+.seventh-bg-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.seventh-bg-image img {
+  width: min(48vw, 620px);
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+  background: #fdfbfb;
+  padding: 40px 10% 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 0;
+}
+
+footer h2 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: #303031;
+}
+
+footer ul {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+}
+
+footer a {
+  text-decoration: none;
+  color: #4b4b4b;
+  font-weight: 600;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+footer li:last-child a {
+  color: #6ea892;
+  font-weight: 700;
+}
+
+/* =========================================================
+   MEDIA QUERIES
+   (Grouped & deduped; behavior unchanged)
+   ========================================================= */
+
+/* --- <= 964px: mobile menu --- */
+@media (max-width: 964px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    background: #fdfbfb;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    transform: translateY(-8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 160ms ease, transform 160ms ease;
+    will-change: opacity, transform;
+    z-index: 10;
+  }
+  .menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 14px;
+  }
+  .menu li {
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+  .menu li:last-child {
+    border-bottom: 0;
+  }
+  .menu a {
+    display: block;
+    width: 100%;
+    padding: 12px 4px;
+    font-size: 16px;
+  }
+  .logo .brand span {
+    white-space: normal;
+  }
+}
+
+/* --- <= 900px: mobile layout stacks --- */
+@media (max-width: 900px) {
+  .logo .brand span {
+    font-size: 24px;
+  }
+  .menu ul {
+    gap: 24px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+  .feature-card {
+    width: 100%;
+    max-width: 400px;
+  }
+  .second-page {
+    padding-top: 20px;
+  }
+
+  .third-page {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 0;
+  }
+  .third-page-left {
+    max-width: 100%;
+  }
+  .third-page-card {
+    max-width: 320px;
+  }
+  .card-container::after {
+    top: 10px;
+    left: 10px;
+  }
+  .third-page-logo {
+    display: block;
+    margin: 0 auto 25px;
+  }
+
+  .fourth-page-logo {
+    display: block;
+    margin: 0 auto 25px;
+  }
+
+  .fifth-page {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 60px 8%;
+  }
+  .fifth-page-logo {
+    margin: 0 auto 18px;
+  }
+  .fifth-page-card {
+    max-width: 420px;
+  }
+
+  .seventh-page {
+    flex-direction: column;
+    text-align: center;
+    gap: 32px;
+    padding: 0 8% 50px;
+    margin-top: -120px; /* keep your intended pull-up on small */
+  }
+  .seventh-heading {
+    max-width: none;
+  }
+  .seventh-heading h1 {
+    font-size: 36px;
+    line-height: 48px;
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    padding: 36px 8% 70px;
+  }
+  footer ul {
+    gap: 22px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* --- <= 980px: fourth & sixth page tweaks --- */
+@media (max-width: 980px) {
+  .fourth-page {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 8%;
+    gap: 40px;
+  }
+  .fourth-page-left::before {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 80%;
+    opacity: 0.6;
+  }
+  .fourth-page-logo{
+    margin: 0 auto 25px;
+  }
+
+  .sixth-page {
+    padding: 60px 6% 90px;
+  }
+  .sixth-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .task-card {
+    text-align: left;
+  }
+}
+
+/* --- <= 1100px: sixth cards to 2 cols --- */
+@media (max-width: 1100px) {
+  .sixth-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* --- <= 1200px: fifth page gap --- */
+@media (max-width: 1200px) {
+  .fifth-page {
+    gap: 50px;
+  }
+}
+
+/* --- <= 1024px: navbar/menu & fifth page shift --- */
+@media (max-width: 1024px) {
+  .navbar {
+    padding-inline: 70px;
+  }
+  .menu a {
+    font-size: 13px;
+  }
+}
+
+/* --- >= 1024px: shift 5th page content right (as you had) --- */
+@media (min-width: 1024px) {
+  .fifth-page {
+    justify-content: flex-start;
+    padding-left: 20%;
+    padding-right: 10%;
+    gap: 80px;
+  }
+}
+
+/* --- between 1024px and 1480px: hero text fix width --- */
+@media (min-width: 1024px) and (max-width: 1480px) {
+  .hero-text {
+    max-width: 480px;
+    transform: none;
+    margin-left: 0;
+  }
+  .navbar {
+    padding-inline: 80px;
+    padding-top: 30px;
+  }
+}
+
+/* --- >= 1024px hero image/text transforms --- */
+@media (min-width: 1024px) {
+  .hero-image img {
+    transform: scale(1.42) translateX(27px);
+    transform-origin: center;
+  }
+  .hero-text {
+    transform: scale(1.2) translateX(-50px) translateY(-60px);
+    transform-origin: center;
+  }
+}
+
+/* --- >= 1480px: scale third page & wide seventh --- */
+@media (min-width: 1480px) {
+  .third-page {
+    transform: scale(1.1);
+    transform-origin: center top;
+    padding: 0 24% 200px;
+    gap: 200px;
+  }
+  .seventh-page {
+    padding: 120px 12% 80px;
+    gap: 80px;
+  }
+  .seventh-bg-image img {
+    width: min(46vw, 700px);
+  }
+}
+
+/* --- <= 1480px: seventh-page margin top (as you had) --- */
+@media (max-width: 1480px) {
+  .seventh-page {
+    margin-top: 20px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1479px) {
+  .hero-image img {
+    transform: scale(1.24) translateX(20px); /* smaller scale */
+    transform-origin: center;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1360px) {
+  .hero-text {
+    transform: scale(0.9) translateX(-10px) translateY(0px);
+    transform-origin: center;
+    max-width: 470px; /* keeps it readable */
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+}
